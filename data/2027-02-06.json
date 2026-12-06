@@ -1,4 +1,5 @@
 [
+{"trnOpDate":"2027-02-06","trnNo":"22","seatOriStaCode":"0990","seatDstStaCode":"7000","freeSeats":12},
 {"trnOpDate":"2027-02-06","trnNo":"22","seatOriStaCode":"1000","seatDstStaCode":"0990","freeSeats":12},
 {"trnOpDate":"2027-02-06","trnNo":"22","seatOriStaCode":"1000","seatDstStaCode":"6000","freeSeats":119},
 {"trnOpDate":"2027-02-06","trnNo":"22","seatOriStaCode":"1000","seatDstStaCode":"6130","freeSeats":7},
@@ -123,7 +124,7 @@
 {"trnOpDate":"2027-02-06","trnNo":"277","seatOriStaCode":"7000","seatDstStaCode":"3480","freeSeats":554},
 {"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"1000","seatDstStaCode":"7000","freeSeats":20},
 {"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"1080","seatDstStaCode":"0990","freeSeats":2},
-{"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"2230","seatDstStaCode":"1000","freeSeats":10},
+{"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"2230","seatDstStaCode":"1000","freeSeats":20},
 {"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"3360","seatDstStaCode":"1000","freeSeats":100},
 {"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"3360","seatDstStaCode":"1080","freeSeats":4},
 {"trnOpDate":"2027-02-06","trnNo":"278","seatOriStaCode":"3360","seatDstStaCode":"2230","freeSeats":20},
@@ -211,7 +212,7 @@
 {"trnOpDate":"2027-02-06","trnNo":"421","seatOriStaCode":"6000","seatDstStaCode":"0990","freeSeats":1},
 {"trnOpDate":"2027-02-06","trnNo":"421","seatOriStaCode":"6000","seatDstStaCode":"1040","freeSeats":525},
 {"trnOpDate":"2027-02-06","trnNo":"421","seatOriStaCode":"6000","seatDstStaCode":"7000","freeSeats":5},
-{"trnOpDate":"2027-02-06","trnNo":"422","seatOriStaCode":"1000","seatDstStaCode":"7000","freeSeats":10},
+{"trnOpDate":"2027-02-06","trnNo":"422","seatOriStaCode":"1000","seatDstStaCode":"7000","freeSeats":20},
 {"trnOpDate":"2027-02-06","trnNo":"422","seatOriStaCode":"1040","seatDstStaCode":"1000","freeSeats":40},
 {"trnOpDate":"2027-02-06","trnNo":"422","seatOriStaCode":"1040","seatDstStaCode":"1020","freeSeats":14},
 {"trnOpDate":"2027-02-06","trnNo":"422","seatOriStaCode":"1040","seatDstStaCode":"4340","freeSeats":474},
