@@ -153,6 +153,7 @@
 {"trnOpDate":"2027-01-20","trnNo":"431","seatOriStaCode":"0990","seatDstStaCode":"1040","freeSeats":16},
 {"trnOpDate":"2027-01-20","trnNo":"431","seatOriStaCode":"4340","seatDstStaCode":"1040","freeSeats":522},
 {"trnOpDate":"2027-01-20","trnNo":"431","seatOriStaCode":"4340","seatDstStaCode":"6080","freeSeats":16},
+{"trnOpDate":"2027-01-20","trnNo":"432","seatOriStaCode":"0990","seatDstStaCode":"7000","freeSeats":10},
 {"trnOpDate":"2027-01-20","trnNo":"432","seatOriStaCode":"1040","seatDstStaCode":"0990","freeSeats":20},
 {"trnOpDate":"2027-01-20","trnNo":"432","seatOriStaCode":"1040","seatDstStaCode":"1000","freeSeats":4},
 {"trnOpDate":"2027-01-20","trnNo":"432","seatOriStaCode":"1040","seatDstStaCode":"4340","freeSeats":514},
