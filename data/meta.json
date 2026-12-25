@@ -1,160 +1,156 @@
 {
   "schemaVersion": 1,
   "source": "https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/5a2e672be26f4467a98f121d9ef43885",
-  "sourceSha256": "175a75c84e032f73c355c5a0d669b0fd69c6b727e14e35d057ed3e9bc836fd96",
-  "firstSeenAt": "2026-12-25T07:31:53+08:00",
+  "sourceSha256": "c2f2b63f18302cd07c4b694fc4deb3639096225acf39a2e78dbb718ab5a03dbf",
+  "firstSeenAt": "2026-12-26T07:31:52+08:00",
   "dates": {
-    "2026-12-25": {
-      "rows": 12289,
-      "freeSeats": 226977
-    },
     "2026-12-26": {
-      "rows": 13918,
-      "freeSeats": 217778
+      "rows": 13518,
+      "freeSeats": 225639
     },
     "2026-12-27": {
-      "rows": 11183,
-      "freeSeats": 203423
+      "rows": 11133,
+      "freeSeats": 208892
     },
     "2026-12-28": {
-      "rows": 15364,
-      "freeSeats": 207091
+      "rows": 15032,
+      "freeSeats": 207185
     },
     "2026-12-29": {
-      "rows": 15921,
-      "freeSeats": 189629
+      "rows": 15762,
+      "freeSeats": 191540
     },
     "2026-12-30": {
-      "rows": 14286,
-      "freeSeats": 176565
+      "rows": 14280,
+      "freeSeats": 177873
     },
     "2026-12-31": {
-      "rows": 11286,
-      "freeSeats": 188324
+      "rows": 11238,
+      "freeSeats": 189105
     },
     "2027-01-01": {
-      "rows": 14514,
-      "freeSeats": 214100
+      "rows": 14707,
+      "freeSeats": 217035
     },
     "2027-01-02": {
-      "rows": 14880,
-      "freeSeats": 199995
+      "rows": 14758,
+      "freeSeats": 200107
     },
     "2027-01-03": {
-      "rows": 13073,
-      "freeSeats": 205454
+      "rows": 12962,
+      "freeSeats": 204999
     },
     "2027-01-04": {
-      "rows": 20001,
-      "freeSeats": 200614
+      "rows": 19951,
+      "freeSeats": 200753
     },
     "2027-01-05": {
-      "rows": 16454,
-      "freeSeats": 181963
+      "rows": 16463,
+      "freeSeats": 182233
     },
     "2027-01-06": {
-      "rows": 15075,
-      "freeSeats": 181246
+      "rows": 15025,
+      "freeSeats": 181124
     },
     "2027-01-07": {
-      "rows": 14993,
-      "freeSeats": 178592
+      "rows": 14986,
+      "freeSeats": 178805
     },
     "2027-01-08": {
-      "rows": 16132,
-      "freeSeats": 203824
+      "rows": 16370,
+      "freeSeats": 203255
     },
     "2027-01-09": {
-      "rows": 15955,
-      "freeSeats": 197604
+      "rows": 15935,
+      "freeSeats": 197317
     },
     "2027-01-10": {
-      "rows": 16404,
-      "freeSeats": 206389
+      "rows": 16364,
+      "freeSeats": 206468
     },
     "2027-01-11": {
-      "rows": 18449,
-      "freeSeats": 181865
+      "rows": 18436,
+      "freeSeats": 182037
     },
     "2027-01-12": {
-      "rows": 18173,
-      "freeSeats": 181932
+      "rows": 18125,
+      "freeSeats": 182110
     },
     "2027-01-13": {
-      "rows": 18702,
-      "freeSeats": 181852
+      "rows": 18666,
+      "freeSeats": 181964
     },
     "2027-01-14": {
-      "rows": 15852,
-      "freeSeats": 180831
+      "rows": 15833,
+      "freeSeats": 180956
     },
     "2027-01-15": {
-      "rows": 15921,
-      "freeSeats": 201826
+      "rows": 15838,
+      "freeSeats": 202426
     },
     "2027-01-16": {
-      "rows": 16385,
-      "freeSeats": 198168
+      "rows": 16322,
+      "freeSeats": 198334
     },
     "2027-01-17": {
-      "rows": 16854,
-      "freeSeats": 207151
+      "rows": 16770,
+      "freeSeats": 207467
     },
     "2027-01-18": {
-      "rows": 17610,
-      "freeSeats": 174895
+      "rows": 15702,
+      "freeSeats": 180792
     },
     "2027-01-19": {
-      "rows": 17836,
-      "freeSeats": 176514
+      "rows": 17860,
+      "freeSeats": 176884
     },
     "2027-01-20": {
-      "rows": 18167,
-      "freeSeats": 173615
+      "rows": 18109,
+      "freeSeats": 174195
     },
     "2027-01-21": {
-      "rows": 15171,
-      "freeSeats": 170269
+      "rows": 15025,
+      "freeSeats": 170823
     },
     "2027-01-22": {
-      "rows": 15206,
-      "freeSeats": 191175
+      "rows": 15150,
+      "freeSeats": 192486
     },
     "2027-01-23": {
-      "rows": 14106,
-      "freeSeats": 186359
+      "rows": 14094,
+      "freeSeats": 187441
     },
     "2027-01-24": {
-      "rows": 19437,
-      "freeSeats": 195294
+      "rows": 19129,
+      "freeSeats": 196957
     },
     "2027-01-25": {
-      "rows": 692,
-      "freeSeats": 68438
+      "rows": 15106,
+      "freeSeats": 174502
     },
     "2027-01-26": {
       "rows": 620,
-      "freeSeats": 67099
+      "freeSeats": 67102
     },
     "2027-01-27": {
       "rows": 643,
-      "freeSeats": 67384
+      "freeSeats": 67385
     },
     "2027-01-28": {
-      "rows": 213,
-      "freeSeats": 66942
+      "rows": 221,
+      "freeSeats": 67013
     },
     "2027-01-29": {
-      "rows": 238,
-      "freeSeats": 73053
+      "rows": 242,
+      "freeSeats": 73057
     },
     "2027-01-30": {
-      "rows": 248,
-      "freeSeats": 71808
+      "rows": 253,
+      "freeSeats": 71884
     },
     "2027-01-31": {
-      "rows": 271,
-      "freeSeats": 76153
+      "rows": 274,
+      "freeSeats": 76166
     },
     "2027-02-01": {
       "rows": 175,
@@ -165,52 +161,52 @@
       "freeSeats": 65932
     },
     "2027-02-03": {
-      "rows": 248,
-      "freeSeats": 66296
+      "rows": 252,
+      "freeSeats": 66299
     },
     "2027-02-04": {
       "rows": 308,
       "freeSeats": 67155
     },
     "2027-02-05": {
-      "rows": 261,
-      "freeSeats": 72969
+      "rows": 262,
+      "freeSeats": 72973
     },
     "2027-02-06": {
-      "rows": 364,
-      "freeSeats": 74456
+      "rows": 369,
+      "freeSeats": 74491
     },
     "2027-02-07": {
-      "rows": 363,
-      "freeSeats": 79612
+      "rows": 364,
+      "freeSeats": 79620
     },
     "2027-02-08": {
-      "rows": 336,
-      "freeSeats": 70882
+      "rows": 339,
+      "freeSeats": 70869
     },
     "2027-02-09": {
-      "rows": 297,
-      "freeSeats": 68367
+      "rows": 307,
+      "freeSeats": 68398
     },
     "2027-02-10": {
-      "rows": 277,
-      "freeSeats": 67224
+      "rows": 282,
+      "freeSeats": 67252
     },
     "2027-02-11": {
-      "rows": 167,
-      "freeSeats": 66486
+      "rows": 168,
+      "freeSeats": 66527
     },
     "2027-02-12": {
-      "rows": 180,
-      "freeSeats": 72561
+      "rows": 183,
+      "freeSeats": 72563
     },
     "2027-02-13": {
-      "rows": 188,
-      "freeSeats": 71306
+      "rows": 190,
+      "freeSeats": 71354
     },
     "2027-02-14": {
-      "rows": 202,
-      "freeSeats": 75261
+      "rows": 203,
+      "freeSeats": 75262
     },
     "2027-02-15": {
       "rows": 156,
@@ -233,16 +229,16 @@
       "freeSeats": 72557
     },
     "2027-02-20": {
-      "rows": 199,
-      "freeSeats": 71398
+      "rows": 201,
+      "freeSeats": 71410
     },
     "2027-02-21": {
-      "rows": 204,
+      "rows": 206,
       "freeSeats": 75346
     },
     "2027-02-22": {
-      "rows": 155,
-      "freeSeats": 66741
+      "rows": 156,
+      "freeSeats": 66753
     },
     "2027-02-23": {
       "rows": 149,
@@ -261,20 +257,20 @@
       "freeSeats": 73913
     },
     "2027-02-27": {
-      "rows": 271,
-      "freeSeats": 74089
+      "rows": 272,
+      "freeSeats": 74109
     },
     "2027-02-28": {
-      "rows": 231,
-      "freeSeats": 76710
+      "rows": 232,
+      "freeSeats": 76732
     },
     "2027-03-01": {
-      "rows": 216,
-      "freeSeats": 68030
+      "rows": 217,
+      "freeSeats": 68064
     },
     "2027-03-02": {
-      "rows": 157,
-      "freeSeats": 66417
+      "rows": 158,
+      "freeSeats": 66443
     },
     "2027-03-03": {
       "rows": 147,
@@ -285,20 +281,20 @@
       "freeSeats": 66367
     },
     "2027-03-05": {
-      "rows": 166,
-      "freeSeats": 72287
+      "rows": 168,
+      "freeSeats": 72290
     },
     "2027-03-06": {
-      "rows": 186,
-      "freeSeats": 71555
+      "rows": 190,
+      "freeSeats": 71559
     },
     "2027-03-07": {
       "rows": 196,
       "freeSeats": 75611
     },
     "2027-03-08": {
-      "rows": 154,
-      "freeSeats": 66709
+      "rows": 156,
+      "freeSeats": 66712
     },
     "2027-03-09": {
       "rows": 150,
@@ -310,19 +306,19 @@
     },
     "2027-03-11": {
       "rows": 165,
-      "freeSeats": 66263
+      "freeSeats": 66307
     },
     "2027-03-12": {
-      "rows": 200,
-      "freeSeats": 73092
+      "rows": 201,
+      "freeSeats": 73082
     },
     "2027-03-13": {
-      "rows": 200,
-      "freeSeats": 73452
+      "rows": 203,
+      "freeSeats": 73422
     },
     "2027-03-14": {
-      "rows": 228,
-      "freeSeats": 76307
+      "rows": 230,
+      "freeSeats": 76305
     },
     "2027-03-15": {
       "rows": 160,
@@ -338,35 +334,35 @@
     },
     "2027-03-18": {
       "rows": 155,
-      "freeSeats": 66464
+      "freeSeats": 66508
     },
     "2027-03-19": {
-      "rows": 171,
-      "freeSeats": 72543
+      "rows": 174,
+      "freeSeats": 72597
     },
     "2027-03-20": {
-      "rows": 172,
-      "freeSeats": 71423
+      "rows": 174,
+      "freeSeats": 71464
     },
     "2027-03-21": {
-      "rows": 197,
-      "freeSeats": 76380
+      "rows": 199,
+      "freeSeats": 76390
     },
     "2027-03-22": {
       "rows": 146,
       "freeSeats": 66706
     },
     "2027-03-23": {
-      "rows": 143,
-      "freeSeats": 66191
+      "rows": 144,
+      "freeSeats": 66265
     },
     "2027-03-24": {
-      "rows": 149,
-      "freeSeats": 66214
+      "rows": 151,
+      "freeSeats": 66246
     },
     "2027-03-25": {
-      "rows": 140,
-      "freeSeats": 66042
+      "rows": 146,
+      "freeSeats": 65984
     },
     "2027-03-26": {
       "rows": 152,
@@ -387,6 +383,10 @@
     "2027-03-30": {
       "rows": 139,
       "freeSeats": 66042
+    },
+    "2027-03-31": {
+      "rows": 66,
+      "freeSeats": 29662
     },
     "2027-05-05": {
       "rows": 1,
